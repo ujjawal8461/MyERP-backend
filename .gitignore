@@ -2,3 +2,4 @@ node_modules
 dist
 .env
 MyERP-Backend-Roadmap.md
+src/generated/
