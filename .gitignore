@@ -3,3 +3,4 @@ dist
 .env
 MyERP-Backend-Roadmap.md
 src/generated/
+docs
