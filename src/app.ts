@@ -16,7 +16,7 @@ app.use(cors());
 app.use(express.json());
 
 app.get("/health", (_req: Request, res: Response) => {
-  sendSuccess(res, { message: "Server is running:" });
+  sendSuccess(res, { message: "Server is running" });
 });
 
 app.use("/api", apiRateLimiter, apiRouter);
